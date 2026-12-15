@@ -2,7 +2,7 @@
 
 Derin Öğrenme dersi dönem projesi. 10 saniyelik, 12 derivasyonlu EKG kaydını 5 sınıfa (NORM, MI, STTC, CD, HYP) ayırır. İki mimariyi (1D-CNN ve çift yönlü GRU) aynı veri ve aynı ayrımla karşılaştırır: doğruluk, macro-F1, AUC, gürültü/taban kayması/kısaltma dayanıklılığı, hata örtüşmesi ve ısı haritası.
 
-Ekip: İrem, Feyza
+Ekip: Feyza Akkuş, İrem Duman
 
 ## Özet
 
