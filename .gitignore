@@ -1,0 +1,6 @@
+veri/
+ciktilar/
+ciktilar_test/
+*.npy
+*.pt
+__pycache__/
