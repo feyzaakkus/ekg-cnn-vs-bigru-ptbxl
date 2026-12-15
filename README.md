@@ -108,8 +108,8 @@ notebooklar/  01, 02, 03
 grafikler/    sonuç grafikleri ve tablolar
 sunum/        sunum dosyası
 rapor/        kısa teknik rapor
-veri/         (GitHub'a yüklenmez)
-ciktilar/     (GitHub'a yüklenmez)
+veri/         
+ciktilar/     
 ```
 
 ## Kaynaklar
