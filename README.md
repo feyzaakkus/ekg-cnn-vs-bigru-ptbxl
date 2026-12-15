@@ -112,6 +112,13 @@ veri/
 ciktilar/     
 ```
 
+🎥 **[Canlı Demo Videosunu İzlemek İçin Tıklayın]  https://drive.google.com/file/d/1l3enA2nw7xn3ZxdbEnp9v8Wq93QzolTr/view?usp=drive_link **
+
+
+
+
+
+
 ## Kaynaklar
 
 - Wagner vd. (2020). PTB-XL, a large publicly available electrocardiography dataset. Scientific Data. DOI: 10.1038/s41597-020-0495-6
